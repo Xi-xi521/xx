@@ -1,0 +1,9 @@
+flask==3.1.1
+numpy==2.0.2
+pillow==11.1.0
+opencv-python-headless==4.11.0.86
+tensorflow==2.18.1
+scikit-learn==1.6.1
+pymysql==1.1.1
+DBUtils==3.1.0
+requests==2.34.2

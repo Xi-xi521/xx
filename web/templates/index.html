@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>以图搜图</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 页面头部 -->
+        <header class="header">
+            <h1>🔍 以图搜图</h1>
+            <p class="subtitle">上传图片，查找相似原图</p>
+        </header>
+
+        <!-- 上传区域 -->
+        <section class="upload-section">
+            <div class="upload-area" id="uploadArea">
+                <div class="upload-icon">📁</div>
+                <p class="upload-text">点击选择图片 或 拖拽图片到此处</p>
+                <p class="upload-hint">支持的格式：JPG / PNG / BMP / WebP / GIF / TIFF / JFIF（单文件 ≤ 10MB）</p>
+                <input type="file" id="fileInput" accept=".jpg,.jpeg,.png,.bmp,.webp,.gif,.tiff,.tif,.jfif" hidden>
+                <button class="btn btn-primary" id="selectBtn">选择图片</button>
+            </div>
+            <!-- 图片预览 -->
+            <div class="preview-area" id="previewArea" style="display:none;">
+                <img id="previewImg" src="" alt="预览图">
+                <p id="previewFilename" class="preview-filename"></p>
+                <button class="btn btn-search" id="searchBtn">🔍 开始检索</button>
+                <button class="btn btn-secondary" id="resetBtn">重新选择</button>
+            </div>
+            <!-- 加载状态 -->
+            <div class="loading" id="loading" style="display:none;">
+                <div class="spinner"></div>
+                <p>正在检索中，请稍候...</p>
+            </div>
+        </section>
+
+        <!-- 错误提示 -->
+        <div class="error-message" id="errorMsg" style="display:none;"></div>
+
+        <!-- 检索结果 -->
+        <section class="result-section" id="resultSection" style="display:none;">
+            <h2>检索结果 <span class="result-count" id="resultCount"></span></h2>
+            <div class="result-grid" id="resultGrid"></div>
+        </section>
+    </div>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

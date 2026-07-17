@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# 虚拟环境
+.venv/
+
+# 特征库（自动生成）
+feature_db/
+*.npy
+
+# 上传文件（自动生成）
+uploads/
+
+# IDE
+.idea/
+*.iml
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 配置文件（含数据库密码）
+config.py
